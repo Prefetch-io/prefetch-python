@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Python client for Prefetch web data and company intelligence"
 requires-python = ">=3.10"
 readme = "README.md"
+license = "MIT"
 
 [project.urls]
 Repository = "https://github.com/Prefetch-io/prefetch-python"

@@ -85,3 +85,7 @@ Use the [API documentation](https://docs.prefetch.io) for available fields and c
 ## Tests
 
 Run `python -m unittest discover -s tests`. Tests use a local HTTP server and a dummy key.
+
+## License
+
+[MIT](LICENSE)
